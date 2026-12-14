@@ -334,7 +334,7 @@ public abstract class HibBaseEventStamp extends HibStamp implements ICalendarCon
     private static VAlarm getDisplayAlarm(VEvent event) {
         ComponentList<VAlarm> alarmsList = event.getAlarms();
         for (VAlarm alarm : alarmsList) {
-            if (alarm.getProperties().getProperty(Property.ACTION).equals(Action.DISPLAY)) {
+            if (Action.DISPLAY.equals(alarm.getProperties().getProperty(Property.ACTION))) {
                 return alarm;
             }
         }
